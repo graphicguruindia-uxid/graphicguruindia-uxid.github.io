@@ -1,3 +1,181 @@
+// WhatsApp Chat Widget
+(function() {
+    'use strict';
+    
+    var WHATSAPP_NUMBER = '919849180563';
+    var WIDGET_ID = 'gg-whatsapp-widget';
+    var TOGGLE_ID = 'gg-whatsapp-toggle';
+    var WINDOW_ID = 'gg-whatsapp-window';
+    var CLOSE_ID = 'gg-whatsapp-close';
+    var FORM_ID = 'gg-whatsapp-form';
+    var INPUT_ID = 'gg-whatsapp-input';
+    var SEND_ID = 'gg-whatsapp-send';
+    var BODY_ID = 'gg-whatsapp-body';
+    var BADGE_ID = 'gg-whatsapp-badge';
+    
+    var isOpen = false;
+    var unreadCount = 0;
+    
+    function initWhatsAppWidget() {
+        var widget = document.getElementById(WIDGET_ID);
+        var toggle = document.getElementById(TOGGLE_ID);
+        var windowEl = document.getElementById(WINDOW_ID);
+        var closeBtn = document.getElementById(CLOSE_ID);
+        var form = document.getElementById(FORM_ID);
+        var input = document.getElementById(INPUT_ID);
+        var sendBtn = document.getElementById(SEND_ID);
+        var body = document.getElementById(BODY_ID);
+        var badge = document.getElementById(BADGE_ID);
+        
+        if (!widget || !toggle || !windowEl || !closeBtn || !form || !input || !sendBtn || !body) {
+            return; // Widget not on this page
+        }
+        
+        function openWindow() {
+            isOpen = true;
+            windowEl.hidden = false;
+            toggle.setAttribute('aria-expanded', 'true');
+            toggle.classList.add('gg-whatsapp-toggle-open');
+            unreadCount = 0;
+            updateBadge();
+            input.focus();
+            
+            // Announce to screen readers
+            announceToScreenReader('WhatsApp chat opened');
+        }
+        
+        function closeWindow() {
+            isOpen = false;
+            windowEl.hidden = true;
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.classList.remove('gg-whatsapp-toggle-open');
+            announceToScreenReader('WhatsApp chat closed');
+        }
+        
+        function toggleWindow() {
+            if (isOpen) {
+                closeWindow();
+            } else {
+                openWindow();
+            }
+        }
+        
+        function updateBadge() {
+            if (badge) {
+                if (unreadCount > 0 && !isOpen) {
+                    badge.textContent = unreadCount > 9 ? '9+' : unreadCount;
+                    badge.style.display = 'flex';
+                } else {
+                    badge.style.display = 'none';
+                }
+            }
+        }
+        
+        function announceToScreenReader(message) {
+            var announcer = document.createElement('div');
+            announcer.setAttribute('role', 'status');
+            announcer.setAttribute('aria-live', 'polite');
+            announcer.className = 'visually-hidden-focusable';
+            announcer.textContent = message;
+            document.body.appendChild(announcer);
+            setTimeout(function() { document.body.removeChild(announcer); }, 1000);
+        }
+        
+        function addMessage(text, isUser) {
+            var messageEl = document.createElement('div');
+            messageEl.className = 'gg-whatsapp-message' + (isUser ? ' gg-whatsapp-message-user' : ' gg-whatsapp-message-bot');
+            var contentEl = document.createElement('div');
+            contentEl.className = 'gg-whatsapp-message-content';
+            contentEl.textContent = text;
+            messageEl.appendChild(contentEl);
+            body.appendChild(messageEl);
+            body.scrollTop = body.scrollHeight;
+            
+            if (!isUser && !isOpen) {
+                unreadCount++;
+                updateBadge();
+            }
+        }
+        
+        function sendMessage() {
+            var text = input.value.trim();
+            if (!text) return;
+            
+            addMessage(text, true);
+            input.value = '';
+            
+            // Open WhatsApp with pre-filled message
+            var encodedText = encodeURIComponent(text);
+            var whatsappUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodedText;
+            
+            // Small delay to show user message before redirect
+            setTimeout(function() {
+                window.open(whatsappUrl, '_blank', 'noopener');
+            }, 300);
+        }
+        
+        // Event listeners
+        toggle.addEventListener('click', toggleWindow);
+        closeBtn.addEventListener('click', closeWindow);
+        
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            sendMessage();
+        });
+        
+        // Handle Enter key (but allow Shift+Enter for newlines if needed later)
+        input.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+            }
+        });
+        
+        // Close on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && isOpen) {
+                closeWindow();
+            }
+        });
+        
+        // Click outside to close (on mobile)
+        document.addEventListener('click', function(e) {
+            if (isOpen && !widget.contains(e.target)) {
+                closeWindow();
+            }
+        });
+        
+        // Prevent clicks inside widget from closing it
+        windowEl.addEventListener('click', function(e) {
+            e.stopPropagation();
+        });
+        
+        // Show welcome message after a delay on first visit
+        var hasVisited = sessionStorage.getItem('gg-whatsapp-visited');
+        if (!hasVisited) {
+            sessionStorage.setItem('gg-whatsapp-visited', 'true');
+            setTimeout(function() {
+                if (!isOpen) {
+                    unreadCount = 1;
+                    updateBadge();
+                    // Subtle animation to draw attention
+                    toggle.classList.add('gg-whatsapp-pulse');
+                    setTimeout(function() {
+                        toggle.classList.remove('gg-whatsapp-pulse');
+                    }, 3000);
+                }
+            }, 10000); // 10 seconds after page load
+        }
+    }
+    
+    // Initialize when DOM is ready
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initWhatsAppWidget);
+    } else {
+        initWhatsAppWidget();
+    }
+})();
+
 document.getElementById('copyright-year').textContent = new Date().getFullYear();
 $(function() {
     'use strict';
