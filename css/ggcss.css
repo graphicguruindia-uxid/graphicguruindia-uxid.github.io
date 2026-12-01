@@ -547,7 +547,20 @@ html {
 .navbar-toggler .icon-bar+.icon-bar {
     margin-top: 4px;
 }
-
+.nav-cta {
+    background-color: #2563eb;
+    color: #ffffff !important;
+    padding: 0.5rem 1.25rem;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+.nav-cta:hover {
+   
+    text-decoration: none;
+    background-color: var(--accent)!important;
+}
 @media (min-width: 768px) {
     .navbar-toggler {
         display: none;
