@@ -4287,6 +4287,115 @@ svg.icon {
 }
 }
 
+/* AI-Augmented Design Section (GRAA-23) */
+.gg-ai-design {
+    background: #faf9fe;
+}
+
+.gg-ai-design-grid {
+    margin-top: 30px;
+}
+
+.gg-ai-card {
+    height: 100%;
+    background: #ffffff;
+    border: 1px solid #eceaf6;
+    border-radius: 16px;
+    padding: 36px 28px;
+    transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease, border-color var(--transition-speed) ease;
+}
+
+.gg-ai-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 24px 48px rgba(70, 40, 186, 0.14);
+    border-color: rgba(70, 40, 186, 0.35);
+}
+
+.gg-ai-card-accent {
+    background: linear-gradient(150deg, var(--bg-dark), var(--primary));
+    border-color: transparent;
+}
+
+.gg-ai-card-accent .gg-ai-title,
+.gg-ai-card-accent .gg-ai-text {
+    color: #ffffff;
+}
+
+.gg-ai-card-accent .gg-ai-text {
+    opacity: 0.85;
+}
+
+.gg-ai-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    border-radius: 16px;
+    background: rgba(70, 40, 186, 0.1);
+    color: var(--primary);
+    margin-bottom: 22px;
+    transition: background var(--transition-speed) ease, color var(--transition-speed) ease;
+}
+
+.gg-ai-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.gg-ai-card:hover .gg-ai-icon {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+.gg-ai-card-accent .gg-ai-icon {
+    background: rgba(255, 255, 255, 0.14);
+    color: var(--accent);
+}
+
+.gg-ai-card-accent:hover .gg-ai-icon {
+    background: var(--accent);
+    color: #ffffff;
+}
+
+.gg-ai-title {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--bg-dark);
+    margin-bottom: 14px;
+}
+
+.gg-ai-text {
+    font-size: 14.5px;
+    line-height: 1.75;
+    color: #5d5a72;
+    margin-bottom: 20px;
+}
+
+.gg-section-lead {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #5d5a72;
+    max-width: 640px;
+    margin-bottom: 0;
+}
+
+.gg-ai-design-cta {
+    text-align: right;
+    margin-top: 24px;
+}
+
+.gg-ai-design-cta .btn {
+    font-size: 13px;
+    padding: 10px 24px;
+}
+
+@media only screen and (max-width: 991px) {
+    .gg-ai-design-cta {
+        text-align: center;
+    }
+}
+
 /* ============================================================
    DSR-10 CMS specialist reposition (GRAA-2)
    Appended: Oct 2026
