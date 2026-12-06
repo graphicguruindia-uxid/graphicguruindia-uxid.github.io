@@ -207,6 +207,42 @@
     <a id="scroll-top" href="javascript:void(0)" aria-label="Scroll to top"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M352 352c-8.188 0-16.38-3.125-22.62-9.375L192 205.3l-137.4 137.4c-12.5 12.5-32.75 12.5-45.25 0s-12.5-32.75 0-45.25l160-160c12.5-12.5 32.75-12.5 45.25 0l160 160c12.5 12.5 12.5 32.75 0 45.25C368.4 348.9 360.2 352 352 352z"/></svg></a>
     <!--Scroll to Top Section Ends-->
 
+    <!-- WhatsApp Chat Widget -->
+    <div id="gg-whatsapp-widget" class="gg-whatsapp-widget" aria-label="WhatsApp chat support">
+        <button id="gg-whatsapp-toggle" class="gg-whatsapp-toggle" aria-label="Open WhatsApp chat" aria-expanded="false">
+            <svg class="gg-whatsapp-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M193.3 37.5C86.6 37.5 0 124.2 0 231c0 37.8 11.2 73.5 32.2 104.3L0 480l107.2-28.6C43.6 494 18.8 512 0 512c106.1 0 192-85.9 192-192 0-40.1-11.2-77.1-31.4-108.4 3.8-6.3 5.5-14.5 5.5-23.1 0-81.1-66-147.1-147.1-147.1zm318.3 62.7c-17.3 15.2-41.9 24.9-69.5 24.9-42.6 0-76.1-33.5-76.1-74.7 0-18.4 7.8-35.1 20.2-47.5 2.2-2.2 3.1-4.8 2.2-7.4-2.5-8.4-12.1-13.8-19.7-12.1-3.1.7-6.5 2.4-9.7 5.3-11.6 10.7-29.4 34.7-42.4 63.4-2.8 6.3-4.3 14.2-4.3 22.1 0 43.5 37.2 78.9 83.1 78.9 19.5 0 38-4.1 54.7-12.1 3.5-1.7 7.1-3.1 10.6-4.4 2.2-.8 3.3 1 3.1 3.1-.8 8.8-9.6 17.4-19 25.1-6.6 5.4-11.3 11-16 16.1-2.1 2.3-4.3 4.3-6.2 6.5-1.2.9-3.5 1.4-5.5.6z"/></svg>
+            <span class="gg-whatsapp-badge" aria-hidden="true">1</span>
+        </button>
+        <div id="gg-whatsapp-window" class="gg-whatsapp-window" role="dialog" aria-label="WhatsApp chat window" hidden>
+            <div class="gg-whatsapp-header">
+                <div class="gg-whatsapp-header-info">
+                    <img src="images/GraphicGuruIndia-logo.png" alt="" width="40" height="40" class="gg-whatsapp-avatar" loading="lazy">
+                    <div>
+                        <strong>Graphicguru India</strong>
+                        <span class="gg-whatsapp-status">Typically replies within minutes</span>
+                    </div>
+                </div>
+                <button id="gg-whatsapp-close" class="gg-whatsapp-close" aria-label="Close chat window">&times;</button>
+            </div>
+            <div class="gg-whatsapp-body">
+                <div class="gg-whatsapp-message gg-whatsapp-message-bot">
+                    <div class="gg-whatsapp-message-content">
+                        Hi there! 👋 How can I help you today?
+                    </div>
+                </div>
+            </div>
+            <div class="gg-whatsapp-footer">
+                <form id="gg-whatsapp-form" class="gg-whatsapp-form" onsubmit="return false;">
+                    <input type="text" id="gg-whatsapp-input" class="gg-whatsapp-input" placeholder="Type a message..." aria-label="Your message" autocomplete="off">
+                    <button type="submit" id="gg-whatsapp-send" class="gg-whatsapp-send" aria-label="Send message via WhatsApp">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M476.3 84.7c-99.2-99.2-261.1-99.2-360.4 0l-56.6 56.6c-17.4 17.4-17.4 45.5 0 62.9l56.6 56.6c99.2 99.2 261.1 99.2 360.4 0l56.6-56.6c17.4-17.4 17.4-45.5 0-62.9l-56.6-56.6zm-200 200L176.3 321.3c-17.4 17.4-45.5 17.4-62.9 0l-56.6-56.6c-17.4-17.4-17.4-45.5 0-62.9l56.6 56.6c17.4-17.4 45.5-17.4 62.9 0l56.6 56.6c17.4 17.4 17.4 45.5 0 62.9z"/></svg>
+                    </button>
+                </form>
+                <p class="gg-whatsapp-disclaimer">Messages open in WhatsApp. Standard messaging rates may apply.</p>
+            </div>
+        </div>
+    </div>
+
     <!--Scripts Section Starts-->
     <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" defer></script>
     <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/js/bootstrap.min.js" defer></script>
