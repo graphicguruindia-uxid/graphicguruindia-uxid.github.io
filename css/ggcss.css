@@ -2342,7 +2342,7 @@ address {
 }
 
 .footer-bottom .logo img {
-    height: 40px;
+    height: 30px;
     opacity: 0.8;
     transition: opacity 0.3s ease;
 }
@@ -2927,6 +2927,8 @@ svg.icon {
 
 .header .navbar-brand img.logo {
     transition: height 0.35s ease;
+    max-height: 30px;
+    width: auto;
 }
 
 .header.header-shrink {
@@ -2936,14 +2938,14 @@ svg.icon {
 
 @media (min-width: 768px) {
     .header .navbar-brand img.logo {
-        height: 70px;
+        height: 30px;
         width: auto;
     }
     .header.header-shrink .navbar-brand {
         height: 56px;
     }
     .header.header-shrink .navbar-brand img.logo {
-        height: 42px;
+        height: 30px;
     }
     .header.header-shrink .navbar-nav {
         margin-top: 4px;
@@ -2952,14 +2954,14 @@ svg.icon {
 
 @media (max-width: 767px) {
     .header .navbar-brand img.logo {
-        height: 60px;
+        height: 30px;
         width: auto;
     }
     .header.header-shrink .navbar-brand {
         height: 50px;
     }
     .header.header-shrink .navbar-brand img.logo {
-        height: 38px;
+        height: 30px;
     }
 }
 /* =============================================================
