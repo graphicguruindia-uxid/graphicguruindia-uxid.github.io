@@ -5121,3 +5121,330 @@ svg.icon {
         transition: none !important;
     }
 }
+
+/* ============================================================
+   GRAA-21 CMS Check landing page
+   ============================================================ */
+.gg-check-page .gg-check-hero {
+    background: linear-gradient(180deg, #f7f5ff 0%, #ffffff 100%);
+    padding-top: 70px;
+    padding-bottom: 50px;
+    overflow: hidden;
+}
+
+.gg-check-page .gg-check-hero .gg-page-title {
+    max-width: 680px;
+}
+
+.gg-check-page .gg-check-hero .gg-page-lead {
+    margin-bottom: 28px;
+}
+
+.gg-check-page .gg-check-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    margin: 0;
+    padding: 0;
+}
+
+.gg-check-page .gg-check-stats li {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 7px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #5d5a72;
+}
+
+.gg-check-page .gg-check-stats strong {
+    font-size: 20px;
+    color: var(--primary);
+}
+
+.gg-check-page .gg-check-booking {
+    position: relative;
+    z-index: 1;
+    background: #ffffff;
+    border: 1px solid #e7e3f7;
+    border-radius: 20px;
+    padding: 32px 28px;
+    box-shadow: 0 24px 60px rgba(14, 34, 88, 0.1);
+}
+
+.gg-check-page .gg-check-booking .gg-eyebrow {
+    margin-bottom: 14px;
+}
+
+.gg-check-page .gg-check-booking p {
+    font-size: 14.5px;
+    line-height: 1.8;
+    color: #5d5a72;
+    margin-bottom: 22px;
+}
+
+.gg-check-page .gg-check-booking-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.gg-check-page .gg-check-booking-meta {
+    margin: 18px 0 0;
+    padding: 18px 0 0;
+    border-top: 1px solid #efedf8;
+    display: grid;
+    gap: 8px;
+}
+
+.gg-check-page .gg-check-booking-meta li {
+    position: relative;
+    padding-left: 24px;
+    font-size: 13.5px;
+    color: #5d5a72;
+}
+
+.gg-check-page .gg-check-booking-meta li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    color: var(--primary);
+    font-weight: 800;
+}
+
+.gg-check-page .gg-service-icon i {
+    font-size: 28px;
+    line-height: 1;
+}
+
+.gg-check-page .gg-check-list {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 14px;
+}
+
+.gg-check-page .gg-check-list li {
+    position: relative;
+    padding-left: 32px;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #47445a;
+}
+
+.gg-check-page .gg-check-list li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(70, 40, 186, 0.1);
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.gg-check-page .gg-check-list-muted li::before {
+    background: rgba(138, 134, 163, 0.14);
+    color: #8a86a3;
+}
+
+.gg-check-page .gg-check-output {
+    background: #ffffff;
+}
+
+.gg-check-page .gg-check-look {
+    height: 100%;
+    background: #ffffff;
+    border: 1px solid #eceaf6;
+    border-radius: 18px;
+    padding: 30px 28px;
+}
+
+.gg-check-page .gg-check-look-list {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 18px;
+}
+
+.gg-check-page .gg-check-look-list li {
+    display: grid;
+    gap: 4px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #f0eef8;
+}
+
+.gg-check-page .gg-check-look-list li:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.gg-check-page .gg-check-look-list strong {
+    font-size: 15px;
+    color: var(--bg-dark);
+}
+
+.gg-check-page .gg-check-look-list span {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #5d5a72;
+}
+
+.gg-check-page .gg-check-process {
+    background: #faf9fe;
+}
+
+.gg-check-page .gg-check-platforms-section {
+    background: linear-gradient(150deg, var(--bg-dark), #191046);
+    color: #ffffff;
+}
+
+.gg-check-page .gg-check-platforms-section .gg-section-title {
+    color: #ffffff;
+}
+
+.gg-check-page .gg-check-platforms-section .gg-section-lead {
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.gg-check-page .gg-check-platforms {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.gg-check-page .gg-check-platforms li {
+    display: grid;
+    gap: 4px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    padding: 18px 20px;
+}
+
+.gg-check-page .gg-check-platforms strong {
+    font-size: 15px;
+    color: var(--accent);
+}
+
+.gg-check-page .gg-check-platforms span {
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.gg-check-page .gg-check-fit {
+    height: 100%;
+    background: #ffffff;
+    border: 1px solid #eceaf6;
+    border-radius: 18px;
+    padding: 30px 28px;
+}
+
+.gg-check-page .gg-check-fit h3 {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--bg-dark);
+    margin-bottom: 18px;
+}
+
+.gg-check-page .gg-check-fit-muted {
+    background: #faf9fe;
+    border-color: #e7e3f7;
+}
+
+.gg-check-page .gg-check-faq-section {
+    background: #ffffff;
+}
+
+.gg-check-page .gg-check-faq {
+    margin-top: 28px;
+    border-top: 1px solid #eceaf6;
+}
+
+.gg-check-page .gg-check-faq details {
+    border-bottom: 1px solid #eceaf6;
+}
+
+.gg-check-page .gg-check-faq summary {
+    position: relative;
+    cursor: pointer;
+    list-style: none;
+    padding: 20px 44px 20px 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--bg-dark);
+}
+
+.gg-check-page .gg-check-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.gg-check-page .gg-check-faq summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(70, 40, 186, 0.08);
+    color: var(--primary);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.gg-check-page .gg-check-faq details[open] summary::after {
+    content: "\2212";
+}
+
+.gg-check-page .gg-check-faq details p {
+    margin: 0 0 20px;
+    padding-right: 40px;
+    font-size: 14.5px;
+    line-height: 1.8;
+    color: #5d5a72;
+}
+
+@media (max-width: 991px) {
+    .gg-check-page .gg-check-hero {
+        padding-top: 50px;
+    }
+
+    .gg-check-page .gg-check-booking {
+        position: static;
+    }
+
+    .gg-check-page .gg-check-platforms {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    .gg-check-page .gg-check-stats {
+        gap: 10px 18px;
+    }
+
+    .gg-check-page .gg-check-booking,
+    .gg-check-page .gg-check-look,
+    .gg-check-page .gg-check-fit {
+        padding: 24px 20px;
+    }
+
+    .gg-check-page .gg-check-faq details p {
+        padding-right: 0;
+    }
+}
