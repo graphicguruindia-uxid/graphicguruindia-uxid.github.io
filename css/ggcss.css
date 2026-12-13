@@ -46,6 +46,14 @@ img {
     border: 0;
 }
 
+/* Responsive images: never let a photo force horizontal scroll on small screens.
+   Elements that need a fixed size (logos, avatars, hero image) set it via their
+   own class rules, which win over this base rule. */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
  :focus {
     outline: 0
 }
@@ -3208,6 +3216,13 @@ svg.icon {
     z-index: 0;
 }
 
+.gg-hero-illustration img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+}
+
 .gg-hero-overlay {
     position: absolute;
     inset: 0;
@@ -4637,6 +4652,14 @@ svg.icon {
     font-weight: 600;
     letter-spacing: 0.5px;
     text-transform: uppercase;
+}
+
+.gg-photo-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
 }
 
 /* GRAA-5 Contact page */
