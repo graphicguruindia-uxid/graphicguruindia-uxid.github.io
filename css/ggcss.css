@@ -567,6 +567,39 @@ html {
     }
 }
 
+/* Mobile improvements */
+@media (max-width: 767px) {
+    /* Comfortable tap targets in the collapsed menu */
+    .navbar-nav .nav-link {
+        padding: 10px 15px;
+        font-size: 15px;
+    }
+
+    /* Desktop nav CTA is redundant beside the hero CTAs on phones */
+    .nav-cta {
+        display: none;
+    }
+
+    /* Cards stack full-width; give them vertical breathing room */
+    .gg-service-card,
+    .gg-ai-card {
+        margin-bottom: 30px;
+    }
+
+    /* Full-width hero CTAs are easier to tap */
+    .gg-hero-buttons .btn {
+        width: 100%;
+    }
+
+    /* Keep inputs at 16px so iOS does not zoom on focus */
+    .gg-whatsapp-input,
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 16px;
+        padding: 12px;
+    }
+}
+
 
 /*Banner*/
 
