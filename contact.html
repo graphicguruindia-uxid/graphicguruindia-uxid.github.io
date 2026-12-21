@@ -126,9 +126,11 @@
                     <!-- Form -->
                     <div class="col-lg-7">
                         <div class="gg-contact-card">
-                            <form class="contact-form" id="contactForm" action="https://formsubmit.app/f/e3bfdcdq6h" method="POST" novalidate>
-                                    <input type="hidden" name="_captcha" value="false">
-                                    <input type="hidden" name="_json" value="true">
+                            <form class="contact-form" id="contactForm" action="https://formspree.io/f/mqkrvkky" method="POST" novalidate>
+                                <input type="hidden" name="_subject" value="New inquiry from Graphicguru India">
+                                <!-- Honeypot -->
+                                <input type="text" name="_gotcha" style="display:none">
+                                
                                 <div class="form-group" style="margin-bottom:16px;">
                                     <label for="platform" style="font-weight:700;">Which platform do you run? <span style="color:#a00;">*</span></label>
                                     <select class="form-control" id="platform" name="platform" required aria-required="true">
@@ -188,18 +190,22 @@
                                     <label for="message" style="font-weight:700;">Anything else? (optional)</label>
                                     <textarea class="form-control" id="message" name="message" rows="4"></textarea>
                                 </div>
-                                <div class="form-group" style="margin-bottom:16px;">
-                                    <label for="spamChk" class="visually-hidden">Anti-spam verification</label>
-                                    <input type="hidden" id="spamChk" name="spamChk" value="7">
-                                </div>
-                                <div class="form-group" style="margin-top:20px;margin-bottom:0;">
+                                <div class="form-group" style="margin-top:20px;margin-bottom:16px;">
                                     <button type="submit" class="btn circle btn-theme effect btn-md" id="sendFeedback">Send message</button>
                                 </div>
+                                <!-- Success/Error messages -->
+                                <div id="form-messages" style="display:none;margin-top:16px;padding:10px;border-radius:4px;" role="status" aria-live="polite"></div>
                             </form>
+                            
+                            <!-- Booking CTA -->
+                            <div class="gg-booking-cta" style="margin-top:20px;padding-top:20px;border-top:1px solid #eee;">
+                                <p style="margin-bottom:10px;">Already know you need a chat?</p>
+                                <a href="https://cal.com/graphicguru-india-h7j0tt/30min" target="_blank" rel="noopener" class="btn circle btn-outline btn-md">Book 30-Min Call</a>
+                            </div>
+
                             <p class="gg-form-promise">
                                 I reply within 24 hours and send an estimate within 48 hours. The first call is free and lasts 30 minutes. An NDA is available on request.
                             </p>
-                            <div id="thanks" style="display:none;margin-top:16px;" role="status" aria-live="polite"></div>
                             <p class="gg-form-fallback">
                                 If the form doesn&rsquo;t send, <a href="javascript:void(0)" class="gg-reveal-contact" data-contact="email">show email</a> or <a href="javascript:void(0)" class="gg-reveal-contact" data-contact="whatsapp">show WhatsApp</a>.
                             </p>
@@ -340,3 +346,4 @@
     <!-- End of Statcounter Code -->
 </body>
 </html>
+
