@@ -248,28 +248,30 @@ var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-moti
     $('form.contact-form').on('submit', function(e) {
         e.preventDefault();
         var $form = $(this);
-        var spamChk = $('#spamChk').val();
-        if (spamChk != '7') {
-            return false;
-        }
+        
+        // Formspree honeypot check (server-side protection, client-side just ignores it)
+        
         if (!$form[0].checkValidity()) {
             $form[0].reportValidity();
             return false;
         }
         var $btn = $('#sendFeedback');
         $btn.prop('disabled', true).text('Sending...');
+        
         $.ajax({
-            type: "POST",
-            url: "https://formsubmit.app/f/e3bfdcdq6h",
+            url: $form.attr('action'),
+            method: "POST",
             data: $form.serialize(),
             dataType: "json",
-            success: function(msg) {
+            success: function(response) {
                 $form.hide();
-                $("#thanks").html(msg.message || "Thank you! I'll get back to you within 24 hours.").show();
-                $("#thanks")[0].scrollIntoView({ behavior: "smooth", block: "center" });
+                $("#form-messages").removeClass('alert-danger').addClass('alert alert-success')
+                    .html("Thank you! I'll get back to you within 24 hours.").show();
+                $("#form-messages")[0].scrollIntoView({ behavior: "smooth", block: "center" });
             },
-            error: function() {
-                $("#thanks").html('<p class="alert alert-danger">Your message couldn\'t be delivered. Please email <a href="mailto:ggindia@graphicguru.in">ggindia@graphicguru.in</a> or message <a href="https://wa.me/919849180563">WhatsApp</a>.</p>').show();
+            error: function(xhr, status, error) {
+                $("#form-messages").removeClass('alert-success').addClass('alert alert-danger')
+                    .html('Your message could not be delivered at this time. Please <a href="mailto:ggindia@graphicguru.in">email us</a> or <a href="https://wa.me/919849180563">message us on WhatsApp</a> instead.').show();
                 $btn.prop('disabled', false).text('Send message');
             }
         });
