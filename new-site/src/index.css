@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Palette */
+  --color-brand-slate-900: #0f172a;
+  --color-brand-slate-600: #475569;
+  --color-brand-slate-200: #e2e8f0;
+  --color-brand-slate-50: #f8fafc;
+  --color-brand-amber-500: #f59e0b;
+  --color-brand-amber-600: #d97706;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  @apply bg-brand-slate-50 text-brand-slate-900;
+}
