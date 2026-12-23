@@ -15,6 +15,11 @@ Thumbs.db
 
 # Scratch (never commit)
 docs/
+new-site/
+old-static/
+plans/
+DESIGN.md
+ledger-refactor.md
 
 # Logs
 *.log
