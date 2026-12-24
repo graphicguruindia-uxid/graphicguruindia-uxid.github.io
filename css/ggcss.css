@@ -6,16 +6,19 @@ Last Modified on 24 Dec 2026
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --primary: #f59e0b;
-  --primary-light: #fbbf24;
-  --accent: #dc2626;
-  --text-dark: #0f172a;
+  /* DESIGN.md color palette */
+  --primary: #f59e0b; /* Amber-500: Primary CTAs */
+  --primary-light: #fbbf24; /* Amber-400: Hover states */
+  --accent: #dc2626; /* Logo Red: Secondary accents/branding */
+  --text-dark: #0f172a; /* Slate-900: Primary text/headers */
   --text-light: #ffffff;
-  --bg-white: #f8fafc;
+  --bg-white: #f8fafc; /* Slate-50: Page background */
   --bg-dark: #0e2258;
+  --muted-ink: #475569; /* Slate-600: Secondary text/body */
+  --border: #e2e8f0; /* Slate-200: Subtle UI dividers */
   --font-family: 'Inter', system-ui, sans-serif;
   --transition-speed: 0.35s;
-  --border-radius: 8px;
+  --border-radius: 8px; /* Subtle rounded corners */
   --border-radius-pill: 30px;
 }
 
