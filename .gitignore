@@ -15,11 +15,31 @@ Thumbs.db
 
 # Scratch (never commit)
 docs/
-new-site/
 old-static/
 plans/
 DESIGN.md
 ledger-refactor.md
+
+# Build output
+new-site/dist/
+
+# Node
+new-site/node_modules/
+new-site/package-lock.json
+new-site/package.json
+
+# Config
+new-site/tsconfig.json
+new-site/tsconfig.node.json
+new-site/tsconfig.tsbuildinfo
+new-site/vite.config.d.ts
+new-site/vite.config.js
+new-site/vitest.config.ts
+
+# Source (tracked separately)
+new-site/src/
+new-site/api/
+new-site/index.html
 
 # Logs
 *.log
