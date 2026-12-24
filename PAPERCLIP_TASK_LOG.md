@@ -36,9 +36,14 @@
 **2026-12-24**
 - **Task:** Implement brand development updates per DESIGN.md guidelines.
 - **Branch:** `founding-engineer/graa-46-brand-development`
-- **Actions:** Created feature branch, committed changes to `Contact.tsx`, `css/ggcss.css`, `contact.html`, and `PAPERCLIP_TASK_LOG.md`.
-- **Verification:** Branch pushed to origin. Ready for PR review.
-- **Status:** Completed. React project structure, `BookingWizard.tsx`, `lead-scoring.ts`, `Contact.tsx`, `App.tsx`, and `content.ts`.
+- **Actions:**
+  - Created feature branch `founding-engineer/graa-46-brand-development`.
+  - Commit 1 (`40ff950`): Deduplicated `Contact.tsx` (removed duplicate `BookingWizard`/`springTransition`/`fadeInUp`), added DESIGN.md CSS variable comments and two new variables (`--muted-ink`, `--border`) to `css/ggcss.css`, added `dsrvm` option to `contact.html` CMS dropdown, updated `PAPERCLIP_TASK_LOG.md`.
+  - Commit 2 (`6867dc3`): Updated task log with GRAA-46 status.
+  - Commit 3 (`c1a4705`): Added Cal.com `InlineEmbed` to `BookingWizard.tsx`, fixed em-dash in Contact.tsx copy.
+  - Commit 4 (`446ca1f`): Restored `.gitignore` to properly exclude `new-site/` source files, build output, node_modules, and config files.
+- **Verification:** All 4 commits pushed to `origin/founding-engineer/graa-46-brand-development`. Working tree is clean.
+- **Status:** Completed. Ready for PR review. React project structure, `BookingWizard.tsx`, `lead-scoring.ts`, `Contact.tsx`, `App.tsx`, and `content.ts`.
 - **Findings:**
   - Lead scoring matrix is implemented in `new-site/src/lib/lead-scoring.ts` with weighted factors (company size, industry, hiring volume, AI interest, urgency, budget).
   - `BookingWizard.tsx` is a 4-step wizard (contact info -> company details -> budget/urgency -> results) with framer-motion animations.
