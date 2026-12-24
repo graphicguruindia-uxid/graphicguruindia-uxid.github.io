@@ -43,7 +43,7 @@ export default function Contact() {
   viewport={{ once: true }}
   variants={fadeInUp}
   >
-  Ready to start your project? Let's discuss how we can help bring your vision to life. from creative design to intelligent automation.
+  Ready to start your project? Let's discuss how we can help bring your vision to life — from creative design to intelligent automation.
   </motion.p>
   </div>
 
