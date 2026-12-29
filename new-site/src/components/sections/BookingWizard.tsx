@@ -3,8 +3,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { calculateLeadScore, getLeadAction, type LeadData } from '../../lib/lead-scoring';
 import { externalLinks } from '../../data/content';
 import { CheckCircle2, AlertCircle, Calendar, ArrowRight, ArrowLeft } from 'lucide-react';
-import { InlineEmbed } from '@calcom/embed-react';
-import { useEffect, useRef } from 'react';
+import Cal, { getCalApi } from "@calcom/embed-react";
+import { useEffect } from "react";
 
 export default function BookingWizard() {
   const [step, setStep] = useState(1);
@@ -235,7 +235,7 @@ export default function BookingWizard() {
                     Based on your requirements, you are a perfect fit for our premium automation services.
                   </p>
                 </div>
-                <InlineEmbed url={externalLinks.booking} />
+                <Cal calLink={externalLinks.booking.replace('https://cal.com/', '')} />
 
               </div>
             ) : action === 'NURTURE' ? (
