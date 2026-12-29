@@ -56,20 +56,20 @@ export default function Contact() {
   variants={fadeInUp}
   >
   <div className="flex items-start gap-4">
-  <div className="w-10 h-10 bg-amber-100 rounded-lg flex items-center justify-center flex-shrink-0">
-  <Mail className="text-brand-amber-600" size={20} />
+  <div className="w-10 h-10 bg-brand-red/10 rounded-lg flex items-center justify-center flex-shrink-0">
+  <Mail className="text-brand-red" size={20} />
   </div>
   <div>
   <h3 className="font-semibold text-brand-slate-900 mb-1">Email</h3>
-  <a href="mailto:ggindia@graphicguru.in" className="text-brand-slate-600 hover:text-brand-amber-500 transition-colors">
+  <a href="mailto:ggindia@graphicguru.in" className="text-brand-slate-600 hover:text-brand-red transition-colors">
   ggindia@graphicguru.in
   </a>
   </div>
   </div>
 
   <div className="flex items-start gap-4">
-  <div className="w-10 h-10 bg-amber-100 rounded-lg flex items-center justify-center flex-shrink-0">
-  <Phone className="text-brand-amber-600" size={20} />
+  <div className="w-10 h-10 bg-brand-red/10 rounded-lg flex items-center justify-center flex-shrink-0">
+  <Phone className="text-brand-red" size={20} />
   </div>
   <div>
   <h3 className="font-semibold text-brand-slate-900 mb-1">Phone</h3>
@@ -78,8 +78,8 @@ export default function Contact() {
   </div>
 
   <div className="flex items-start gap-4">
-  <div className="w-10 h-10 bg-amber-100 rounded-lg flex items-center justify-center flex-shrink-0">
-  <MapPin className="text-brand-amber-600" size={20} />
+  <div className="w-10 h-10 bg-brand-red/10 rounded-lg flex items-center justify-center flex-shrink-0">
+  <MapPin className="text-brand-red" size={20} />
   </div>
   <div>
   <h3 className="font-semibold text-brand-slate-900 mb-1">Location</h3>
